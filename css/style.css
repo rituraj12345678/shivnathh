@@ -1,0 +1,694 @@
+
+/* GLOBAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* NAVIGATION BAR */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: #0b1d3a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.company-name h2 {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+
+.company-name p {
+    color: #d4af37;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d4af37;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    margin-top: 80px;
+    background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+        url("https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 100px 80px;
+}
+
+.content {
+    max-width: 700px;
+}
+
+.content h5 {
+    color: #d4af37;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.content h1 {
+    font-size: 62px;
+    font-weight: bold;
+}
+
+.content h2 {
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.content p {
+    margin-top: 20px;
+    line-height: 1.8;
+    max-width: 650px;
+    font-size: 18px;
+}
+
+/* HERO BUTTONS */
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: black;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn2 {
+    display: inline-block;
+    background: white;
+    color: #0b1d3a;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 25px;
+    margin-left: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background: #d4af37;
+    transform: translateY(-3px);
+}
+
+/* STATISTICS SECTION */
+.stats {
+    background: #d4af37;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.stat-box {
+    min-width: 200px;
+}
+
+.stat-box h2 {
+    font-size: 48px;
+    color: #0b1d3a;
+    font-weight: bold;
+}
+
+.stat-box p {
+    color: #0b1d3a;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 60px;
+    text-align: center;
+}
+
+.about p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* SERVICES SECTION */
+.services {
+    padding: 60px;
+    text-align: center;
+    background: white;
+}
+
+.services h1 {
+    font-size: 40px;
+    color: #0b1d3a;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    padding: 30px;
+    background: #0b1d3a;
+    color: white;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #d4af37;
+}
+
+.card p {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+/* WHY CHOOSE US */
+.why-us {
+    background: #0b1d3a;
+    color: white;
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.why-us h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #d4af37;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.why-card {
+    width: 220px;
+    background: white;
+    color: #0b1d3a;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.why-card h2 {
+    font-size: 32px;
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    font-size: 16px;
+}
+
+/* DIRECTORS SECTION */
+.directors {
+    padding: 80px 40px;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.directors h1 {
+    font-size: 40px;
+    color: #0b1d3a;
+}
+
+.director-text {
+    width: 70%;
+    margin: 20px auto 50px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.director-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.director-card {
+    width: 350px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.director-card:hover {
+    transform: translateY(-8px);
+}
+
+.director-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.director-card h2 {
+    margin-top: 20px;
+    color: #0b1d3a;
+}
+
+.director-card h4 {
+    color: #d4af37;
+    margin: 10px 0;
+}
+
+.director-card p {
+    padding: 0 20px 25px;
+    line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 80px 40px;
+    background: #0b1d3a;
+    color: white;
+}
+
+.contact h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 40px;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.contact-info a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #d4af37;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button {
+    background: #d4af37;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: white;
+}
+
+/* INDUSTRIES SECTION */
+.clients {
+    padding: 80px 40px;
+    background: white;
+    text-align: center;
+}
+
+.clients h1 {
+    font-size: 40px;
+    color: #0b1d3a;
+    margin-bottom: 40px;
+}
+
+.client-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.client-card {
+    width: 250px;
+    padding: 30px;
+    background: #0b1d3a;
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.client-card:hover {
+    background: #d4af37;
+    color: black;
+    transform: translateY(-8px);
+}
+
+/* FOOTER */
+footer {
+    background: #081529;
+    color: white;
+    padding: 50px 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-container div {
+    width: 300px;
+}
+
+.footer-container h2,
+.footer-container h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.footer-container p {
+    line-height: 1.8;
+}
+
+.footer-container a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    color: #d4af37;
+}
+
+footer hr {
+    margin: 30px 0 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.copyright {
+    text-align: center;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+}
+
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+    nav {
+        padding: 0 25px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .company-name h2 {
+        font-size: 17px;
+    }
+
+    .content h1 {
+        font-size: 48px;
+    }
+
+}
+
+
+/* Mobile phones */
+@media (max-width: 768px) {
+
+    nav {
+        height: auto;
+        min-height: 80px;
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .company-name h2 {
+        font-size: 15px;
+    }
+
+    .company-name p {
+        font-size: 11px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-bottom: 8px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero {
+        margin-top: 115px;
+        min-height: 650px;
+        height: auto;
+        padding: 80px 25px;
+        background-position: center;
+    }
+
+    .content h1 {
+        font-size: 38px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+
+    .about,
+    .services {
+        padding: 50px 20px;
+    }
+
+    .why-us,
+    .directors,
+    .contact,
+    .clients {
+        padding: 50px 20px;
+    }
+
+    .director-text {
+        width: 100%;
+    }
+
+    .contact-box {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        min-width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-container div {
+        width: 100%;
+    }
+
+}
+
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+
+    .company-name h2 {
+        font-size: 13px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .content h1 {
+        font-size: 32px;
+    }
+
+    .content h2 {
+        font-size: 19px;
+    }
+
+    .content h5 {
+        font-size: 16px;
+    }
+
+    .btn,
+    .btn2 {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .stat-box h2 {
+        font-size: 38px;
+    }
+
+    .services h1,
+    .why-us h1,
+    .directors h1,
+    .contact h1,
+    .clients h1 {
+        font-size: 30px;
+    }
+
+    .director-card {
+        width: 100%;
+    }
+
+    .whatsapp {
+        width: 50px;
+        height: 50px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+}
